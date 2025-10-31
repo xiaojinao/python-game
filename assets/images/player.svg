@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- 玩家角色 - 像素风格 -->
+  <rect x="8" y="4" width="16" height="8" fill="#4A90E2" />
+  <!-- 头部 -->
+  <rect x="10" y="2" width="12" height="6" fill="#5BA0F2" />
+  <!-- 眼睛 -->
+  <rect x="12" y="4" width="2" height="2" fill="#FFFFFF" />
+  <rect x="18" y="4" width="2" height="2" fill="#FFFFFF" />
+  <!-- 身体 -->
+  <rect x="10" y="8" width="12" height="10" fill="#E25C5C" />
+  <!-- 手臂 -->
+  <rect x="6" y="10" width="4" height="6" fill="#4A90E2" />
+  <rect x="22" y="10" width="4" height="6" fill="#4A90E2" />
+  <!-- 腿 -->
+  <rect x="12" y="18" width="4" height="8" fill="#2C5AA0" />
+  <rect x="16" y="18" width="4" height="8" fill="#2C5AA0" />
+</svg>

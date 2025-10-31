@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- 快速敌人 - 蓝色小怪物 -->
+  <ellipse cx="16" cy="22" rx="10" ry="6" fill="#1976D2" />
+  <ellipse cx="16" cy="20" rx="8" ry="4" fill="#2196F3" />
+  <!-- 眼睛 -->
+  <rect x="12" y="18" width="3" height="3" fill="#FFFFFF" />
+  <rect x="17" y="18" width="3" height="3" fill="#FFFFFF" />
+  <rect x="13" y="19" width="1" height="1" fill="#000000" />
+  <rect x="18" y="19" width="1" height="1" fill="#000000" />
+  <!-- 嘴巴 -->
+  <rect x="14" y="21" width="4" height="1" fill="#0D47A1" />
+  <!-- 尾巴 -->
+  <polygon points="6,20 2,18 4,22" fill="#1976D2" />
+</svg>

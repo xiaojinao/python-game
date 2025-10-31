@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- 速度道具 - 闪电 -->
+  <polygon points="16,2 22,14 18,14 20,30 14,18 18,18" fill="#FFC107" />
+  <polygon points="16,4 20,12 17,12 19,26 15,18 17,18" fill="#FFD54F" />
+  <!-- 光晕效果 -->
+  <circle cx="16" cy="16" r="14" fill="#FFEB3B" opacity="0.3" />
+  <circle cx="16" cy="16" r="10" fill="#FFF176" opacity="0.3" />
+</svg>

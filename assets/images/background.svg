@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- 游戏背景 - 天空和云朵 -->
+  <!-- 天空渐变 -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F7FA;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#skyGradient)" />
+  
+  <!-- 云朵 -->
+  <g id="cloud">
+    <ellipse cx="0" cy="0" rx="25" ry="15" fill="#FFFFFF" opacity="0.8" />
+    <ellipse cx="20" cy="0" rx="30" ry="18" fill="#FFFFFF" opacity="0.8" />
+    <ellipse cx="45" cy="0" rx="25" ry="15" fill="#FFFFFF" opacity="0.8" />
+  </g>
+  
+  <!-- 放置多个云朵 -->
+  <use href="#cloud" transform="translate(100, 80)" />
+  <use href="#cloud" transform="translate(300, 120)" />
+  <use href="#cloud" transform="translate(500, 60)" />
+  <use href="#cloud" transform="translate(650, 100)" />
+  <use href="#cloud" transform="translate(200, 200)" />
+  <use href="#cloud" transform="translate(600, 180)" />
+  
+  <!-- 远山 -->
+  <polygon points="0,400 200,250 400,350 600,200 800,300 800,600 0,600" fill="#A5D6A7" opacity="0.5" />
+  <polygon points="0,450 150,350 300,400 500,300 700,380 800,350 800,600 0,600" fill="#81C784" opacity="0.5" />
+</svg>

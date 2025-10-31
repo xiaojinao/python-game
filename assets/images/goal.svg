@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- 目标点 - 绿色旗帜 -->
+  <!-- 旗杆 -->
+  <rect x="14" y="2" width="4" height="28" fill="#795548" />
+  <!-- 旗帜 -->
+  <polygon points="18,2 30,8 18,14" fill="#4CAF50" />
+  <polygon points="18,2 28,7 18,12" fill="#66BB6A" />
+  <!-- 底座 -->
+  <rect x="10" y="28" width="12" height="4" fill="#5D4037" />
+  <!-- 高光 -->
+  <polygon points="20,4 26,7 20,10" fill="#81C784" opacity="0.7" />
+</svg>
